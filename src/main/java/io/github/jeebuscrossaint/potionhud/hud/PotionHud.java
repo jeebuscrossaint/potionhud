@@ -24,11 +24,11 @@ import java.util.Comparator;
 import java.util.List;
 
 public class PotionHud extends BasicHud {
-    private static final ResourceLocation INVENTORY = new ResourceLocation("textures/gui/container/inventory.png");
-    private static final String[] ROMAN = {"I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"};
-    private static final int ICON = 18;
-    private static final int GAP = 2;
-    private static final int FONT = 9;
+    private static final transient ResourceLocation INVENTORY = new ResourceLocation("textures/gui/container/inventory.png");
+    private static final transient String[] ROMAN = {"I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"};
+    private static final transient int ICON = 18;
+    private static final transient int GAP = 2;
+    private static final transient int FONT = 9;
 
     @Switch(name = "Icon")
     protected boolean showIcon = true;
